@@ -1,0 +1,63 @@
+---
+import Layout from '../layouts/BlogPost.astro';
+---
+
+<Layout
+  title="Privacy Policy — pigi"
+  description="Privacy policy for pigi, a macOS email client."
+  pubDate={new Date('December 1 2026')}
+>
+  <p>Effective date: 2026-12-01</p>
+
+  <p>
+    pigi is a macOS email client created by the owner of this site. It is open
+    source at
+    <a href="https://github.com/yicone/pigi">https://github.com/yicone/pigi</a>.
+  </p>
+
+  <h2>Data we access</h2>
+  <p>
+    pigi accesses only Gmail mailboxes that you explicitly authorize, using
+    Google OAuth and the Gmail API.
+  </p>
+
+  <h2>Where data is stored</h2>
+  <p>
+    Mail data and OAuth tokens are stored only on your own Mac: mail in a local
+    SQLite database, and tokens in the macOS Keychain. Nothing is sent to any
+    server operated by the developer.
+  </p>
+
+  <h2>Sharing and use</h2>
+  <p>
+    No data is shared with or sold to third parties. pigi does not show ads and
+    does not run analytics on mail content.
+  </p>
+
+  <h2>Google API Services User Data Policy</h2>
+  <p>
+    pigi's use and transfer of information received from Google APIs will adhere
+    to the
+    <a href="https://developers.google.com/terms/api-services-user-data-policy"
+      >Google API Services User Data Policy</a
+    >, including the Limited Use requirements.
+  </p>
+
+  <h2>Revoking access and deleting data</h2>
+  <p>
+    You can revoke pigi's access at any time at
+    <a href="https://myaccount.google.com/permissions"
+      >https://myaccount.google.com/permissions</a
+    >. To delete local data, remove the app and its data from your Mac.
+  </p>
+
+  <h2>Contact</h2>
+  <p>
+    You can reach the developer on
+    <a href="https://twitter.com/yicone">Twitter</a> or
+    <a href="https://github.com/yicone">GitHub</a>, or open an issue at
+    <a href="https://github.com/yicone/pigi/issues"
+      >https://github.com/yicone/pigi/issues</a
+    >.
+  </p>
+</Layout>
